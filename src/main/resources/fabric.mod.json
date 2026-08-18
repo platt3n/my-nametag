@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "mynametag",
+	"version": "${version}",
+	"name": "My Nametag",
+	"description": "Shows your own name tag when playing in third person. You can turn it on and off from Mod Menu.",
+	"license": "MIT",
+	"icon": "assets/mynametag/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.mynametag.MyNametagClient"
+		],
+		"modmenu": [
+			"com.mynametag.MyNametagModMenu"
+		]
+	},
+	"mixins": [
+		{
+			"config": "mynametag.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
